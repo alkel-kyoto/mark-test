@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="目印の試し"><title>目印の試し</title>
+<style>body{font-family:-apple-system,sans-serif;margin:0;padding:max(32px,env(safe-area-inset-top)) 20px;color:#111;line-height:1.6}h1{font-size:23px;margin:0 0 16px}.b{border:2px solid #111;border-radius:10px;padding:16px;font-size:19px;font-weight:700}p{margin:4px 0}.s{color:#555;font-size:15px;margin-top:16px}</style></head>
+<body><h1>目印の試し</h1><div class="b"><p id="w"></p><p id="a"></p><p id="n"></p></div><p class="s">この機種の中に入れた日時と回数だけを出しています。どこにも送っていません。</p>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},home=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
+$('w').textContent=home?'ホーム画面から開いています':'ブラウザで開いています';
+try{var k='mark',o=JSON.parse(localStorage.getItem(k)||'null')||{at:Date.now(),n:0};o.n++;localStorage.setItem(k,JSON.stringify(o));
+var d=new Date(o.at);$('a').textContent=(d.getMonth()+1)+'/'+d.getDate()+' '+d.getHours()+':'+String(d.getMinutes()).padStart(2,'0')+' に入れた目印';$('n').textContent='開いたのは '+o.n+'回目'}
+catch(e){$('a').textContent='この機種には、目印を残せません'}})();
+</script></body></html>
